@@ -189,7 +189,6 @@ Veja os exemplos na seção "Como Usar" acima.
 
 Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
-**Challenge by** [**Coodesh**](https://coodesh.com/)  
  
 
 ```plaintext
